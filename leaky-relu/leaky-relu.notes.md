@@ -1,0 +1,1 @@
+**np.where:** run the conditioning thing on the full array
